@@ -19,5 +19,5 @@ def filter_adults(users: List[Dict[str, Union[str, int]]]) -> List[Dict[str, Uni
 - Помогают IDE давать точные подсказки
 - Позволяют запускать `mypy` для поиска ошибок до запуска
 - Делают код самодокументируемым
-```
+
 
